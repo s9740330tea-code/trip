@@ -1,5 +1,5 @@
 // 離線快取：第一次連網開啟後，之後沒網路也能看行程（地圖、即時路線除外）。
-const CACHE = 'trip-v48';
+const CACHE = 'trip-v53';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon.svg','./字體/GenSenRounded2TW-L.woff2','./字體/GenSenRounded2TW-M.woff2','./字體/GenSenRounded2TW-B.woff2','./字體/GenSenRounded2TW-H.woff2','./字體/tsuhsianti-proportional.woff2','./icon-180.png','./icon-192.png','./icon-512.png', './插圖/loading.jpg', './插圖/day-01.jpg','./插圖/page-wish.jpg','./插圖/page-transit.jpg','./插圖/page-money.jpg','./插圖/page-tools.jpg','./插圖/page-guide.jpg'];
 
 self.addEventListener('install', e => {
