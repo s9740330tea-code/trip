@@ -1,6 +1,6 @@
 {
-  "name": "行程手帖",
-  "short_name": "行程手帖",
+  "name": "旅行口袋",
+  "short_name": "旅行口袋",
   "lang": "zh-Hant-TW",
   "start_url": "./index.html",
   "display": "standalone",
